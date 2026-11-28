@@ -1,0 +1,5 @@
+# Orca Worktree-Setup (verifiziert fuer Orca v1.4.280)
+# Pruefkommandos: npm run verify
+scripts:
+  setup: |
+    if [ -f package-lock.json ]; then npm ci; else npm install; fi
