@@ -55,5 +55,4 @@ Diese Preview steht daneben, nicht davor. Die geprüften Details stehen in
 | Projekt | Stack | Domain-Stand |
 | --- | --- | --- |
 | `automobile-quick` (auto-hub) | Astro SSR + D1/KV/AI | `custom_domain`-Routen konfiguriert; die Domain wird derzeit von nginx bedient |
-| `hsb-boden` | Astro statisch → Cloudflare **Pages** | live: `www.hsb-boden.de` per CNAME auf `hsb-boden.pages.dev` |
 | `headblade-germany-review` | Astro statisch → Workers Static Assets | nur `workers.dev`, bewusst ohne Domain |

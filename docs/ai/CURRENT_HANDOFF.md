@@ -1,5 +1,20 @@
 # Current Handoff: HeadBlade Germany
 
+## Nachtrag 2026-12-26: Regeldateien
+
+- `CLAUDE.md` importiert jetzt `AGENTS.md`; doppelte Regeln und Befehle entfernt.
+- `AGENTS.md`: Kontozuordnung berichtigt (`hsb-boden` liegt nicht in diesem
+  Cloudflare-Konto), Wirkung eines Pushs auf den Alias `review` und die nötige
+  npm-Version ergänzt.
+- **Offen:** `npm run check` ist seit `b77c4ae` rot (`ProductHero.astro:16`,
+  `product.price` kann `null` sein). Der Preview-Deploy bricht deshalb vor dem
+  Upload ab; öffentlich steht weiter der Stand `db1f7dc` vom 27.09.2026.
+- **Vor dem Beheben klären:** Der nächste grüne Lauf veröffentlicht auch
+  `src/components/commerce/ProductReviews.astro`. Die Bewertungen und Sternzahlen
+  darin sind laut `docs/ai/SOURCES.md` nicht belegt.
+
+Alles Folgende ist der Stand vom 20.09.2026.
+
 **Session-Ende:** 2026-09-20
 **Branch:** `claude/headblade-pruefung-website-imy0xi`
 **PR:** #3 — offen, `mergeable_state: clean`, alle Checks grün
